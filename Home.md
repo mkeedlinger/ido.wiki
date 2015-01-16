@@ -1,6 +1,9 @@
 # Ido website wiki
 _notice: this is more a wiki for the Ido website, and not really a resource for the language itself_
 
+## Ido Resource links
+https://en.glosbe.com/en/io/
+
 ## Potentially helpful tools
 - https://github.com/watilde/beeplay for making sounds when users get something wrong or right
 - https://github.com/Fooidge/PleaseJS for making random, yet pleasing colors
